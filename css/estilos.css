@@ -1,0 +1,114 @@
+html, body, h1, h2, ul, li, a, figure {
+    margin: 0;
+    padding: 0;
+    font-family: Calibri, Arial;
+    box-sizing: border-box; 
+}
+
+*, *:before, *:after {
+    box-sizing: inherit;
+}
+
+body {
+    width: 90%;
+    max-width: 1000px; 
+    margin-left: auto;
+    margin-right: auto;
+}
+
+header {
+    background-color: rgb(231, 94, 94);
+    border-radius: 10px;
+    padding: 10px;
+    width: 100%; 
+    overflow: hidden; /* Evita que el contenedor colapse por el uso de floats */
+}
+
+/* Alinea el logotipo a la izquierda */
+header img {
+    float: left;
+    vertical-align: middle; 
+}
+
+/* Alinea todo el menú de navegación a la derecha sin Flexbox */
+header nav {
+    float: right;
+    padding: 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-size: 20px;
+    color: #730303;
+    font-weight: bold;
+    padding-left: 10px;
+    padding-right: 20px; /* Reducido para evitar espaciados excesivos a la derecha */
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+    color: black;
+}
+
+header ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+header li {
+    display: inline-block;
+    margin-left: 20px; 
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px; 
+    align-items: center; 
+    width: 100%; 
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+main section {
+    background-color: rgb(231, 94, 94); 
+    padding: 20px;
+    border-radius: 8px;
+    height: 100%; 
+    text-align: justify; 
+} 
+
+main section ul li {
+    text-decoration: none;
+    font-size: 20px;
+    color: #730303;
+    font-weight: bold;
+    padding-left: 10px;
+    padding-right: 10px; 
+}
+
+main section p {
+    text-decoration: none;
+    font-size: 30px;
+    color: #730303;
+    font-weight: bold;
+    padding-left: 10px;
+    padding-right: 10px; 
+}
+
+.foto-gerente img, figure img {
+    width: 100%; 
+    height: auto;
+    display: block; 
+    border-radius: 8px; 
+} 
+
+footer {
+    text-align: center;
+    font-size: 30px;
+    background-color: rgb(231, 94, 94);
+    padding: 20px 0;
+    width: 100%; 
+    border-radius: 10px;
+}
