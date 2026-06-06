@@ -2,41 +2,37 @@ header {
     width: 100%;
 }
 
-/* Caja única que encierra los 4 elementos superiores */
 .barra-navegacion {
     width: 100%;
-    background-color: brown;     /* Color de relleno de la barra */
-    padding: 15px;                 /* Espacio interno para que no toque los bordes */
-    box-sizing: border-box;        /* Evita que altere el ancho de la pantalla */
+    background-color: brown;    
+    padding: 15px;                
+    box-sizing: border-box;       
 }
 
-/* Forzar que todos los enlaces dentro de la barra sean blancos */
 .barra-navegacion a {
     color: white;
-    text-decoration: none;         /* Opcional: quita el subrayado de los enlaces */
+    text-decoration: none;        
 }
 
-/* Mantenemos la alineación horizontal base para los elementos internos */
 .logo, .isquierda, .der1, .der2 {
     display: inline-block;
     vertical-align: middle;
-    width: 23%;                    /* Cada uno ocupa casi un cuarto del espacio */
+    width: 23%;                   
     font-size: 1.2rem;             
-    color: white;                  /* Color de texto por defecto */
-    padding: 0 10px;               /* 0 arriba/abajo, 10px de relleno horizontal (izquierda/derecha) */
-    box-sizing: border-box;        /* Evita que el borde y el padding sumen ancho y rompan la fila */
+    color: white;                
+    padding: 0 10px;              
+    box-sizing: border-box;       
 }
 
 .der1, .der2 {
     text-align: right;
 }
 
-/* La imagen principal queda abajo y completamente libre del borde */
 .abajo {
     display: block;
     clear: both; 
     width: 100%;
-    margin-top: 25px;              /* Separación entre la barra con borde y la imagen */
+    margin-top: 25px;             
 }
 
 .abajo img {
@@ -49,22 +45,19 @@ body {
     padding: 0;
 }
 
-/* --- CAMBIOS AQUÍ: Simula el comportamiento de una tabla --- */
 .cuerpo {
     width: 100%;
-    display: table;          /* Actúa como un contenedor de tabla */
-    table-layout: fixed;     /* Fuerza a que las celdas respeten el ancho del 50% */
+    display: table;         
+    table-layout: fixed;    
 }
 
-/* Cada bloque ocupa exactamente la mitad de la página */
 .gerente, .lista {
-    display: table-cell;     /* Cambiado de inline-block a table-cell */
-    vertical-align: middle;  /* Ahora funciona perfectamente para centrar el texto */
+    display: table-cell;    
+    vertical-align: middle;  
     width: 50%;             
     box-sizing: border-box;
 }
 
-/* Restaura el tamaño del texto para la lista */
 .lista {
     font-size: 30px; 
     padding: 20px; 
@@ -76,7 +69,6 @@ body {
     text-align: center;
 }
 
-/* Asegura que la imagen ocupe su mitad correspondiente */
 .gerente img {
     width: 100%;
     height: auto;
@@ -85,10 +77,212 @@ body {
 
 footer {
     width: 100%;
-    background-color:brown;     /* Mismo color rojo de la barra de navegación */
-    text-align: center;            /* Centra el texto horizontalmente */
-    padding: 30px 0;               /* Agrandar: da espacio arriba y abajo */
-    font-size: 1.5rem;             /* Agrandar: aumenta el tamaño de la letra */
-    color: white;                  /* Color de texto blanco para que contraste */
-    box-sizing: border-box;        /* Evita que el padding altere el ancho total */
+    background-color:brown;     
+    text-align: center;            
+    padding: 30px 0;               
+    font-size: 1.5rem;             
+    color: white;                 
+    box-sizing: border-box;       
+}
+
+.contenedor-login {
+    width: 100%; 
+    max-width: 100%; 
+    margin: 0; 
+    border: none; 
+    padding: 30px;
+    box-sizing: border-box;
+    background-color: brown; 
+}
+
+.caja-login {
+    border: 2px dashed white; 
+    padding: 20px 40px;
+    box-sizing: border-box;
+    text-align: center; 
+}
+
+.caja-login h2 {
+    font-family: sans-serif;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+    color: white;
+}
+
+.grupo-formulario {
+    text-align: left; 
+    margin-bottom: 25px;
+}
+
+.grupo-formulario label {
+    display: block;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+    color: white; 
+}
+
+.grupo-formulario input {
+    display: block;
+    width: 100%;
+    height: 45px;
+    border: 2px solid white; 
+    box-sizing: border-box;
+    padding: 5px 10px;
+    font-size: 1.1rem;
+    background-color: white; 
+    color: black;
+}
+
+.grupo-boton {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.boton-login {
+    display: inline-block;
+    background-color: #c0c0c0; 
+    color: black;
+    font-family: sans-serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 10px 40px;
+    border: 2px solid black;
+    border-radius: 15px; 
+    cursor: pointer;
+}
+
+.boton-login:hover {
+    background-color: #a8a8a8;
+}
+
+.galeria-productos {
+    width: 100%;
+    background-color: brown;
+    padding: 20px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    text-align: center; 
+}
+
+.tarjeta-producto {
+    display: inline-block;
+    width: 33.33%;
+    vertical-align: top;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.borde-producto {
+    border: 3px solid white;
+    background-color: transparent;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: left; 
+    color: white;
+}
+
+.datos-producto {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.imagen-placeholder {
+    width: 100%;
+    height: 120px;
+    border: 3px solid white;
+    margin: 15px 0;
+    text-align: center;
+    line-height: 120px; 
+    font-weight: bold;
+    font-size: 1.3rem;
+    box-sizing: border-box;
+}
+
+.cantidad-contenedor {
+    text-align: right;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.cantidad-contenedor label {
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+.input-cantidad {
+    display: inline-block;
+    vertical-align: middle;
+    width: 60px;
+    height: 35px;
+    border: 3px solid white;
+    background-color: white;
+    color: black;
+    text-align: center;
+    font-size: 1.1rem;
+    box-sizing: border-box;
+}
+
+.descripcion-producto {
+    border: 3px solid white;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.1rem;
+    box-sizing: border-box;
+    min-height: 55px; 
+}
+
+.imagen-contenedor {
+    width: 100%;       
+    height: 200px;     
+    overflow: hidden;  
+    border-radius: 4px;
+}
+
+.imagen-producto {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; 
+    display: block;
+}
+
+@media screen and (max-width:650px){
+    .logo, .isquierda, .der1, .der2 {
+        display: block;
+        width: 100%;
+        text-align: center; 
+        padding: 10px 0;
+    }
+
+    .cuerpo {
+        display: block; 
+    }
+
+    .gerente, .lista {
+        display: block; 
+        width: 100%;
+    }
+
+    .tarjeta-producto {
+        display: block;
+        width: 100%;
+        padding: 15px 0; 
+    }
+
+    .lista {
+        font-size: 20px;
+    }
+
+    .caja-login {
+        padding: 20px 15px; 
+    }
 }
