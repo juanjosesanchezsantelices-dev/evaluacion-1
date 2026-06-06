@@ -1,49 +1,49 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inicio de sesion</title>
-    <link href="css/estilos.css" rel="stylesheet" type="text/css"/>
+    <title>Inicio sesion</title>
+    <link  href="css/estilos.css" rel="stylesheet" type="text/css"/>
+
 </head>
 <body>
     <header>
-        <img src="galeria/logo.jpg" alt="Imagen no disponible"/>
-
-        <nav>
-            <ul>
-                <li><a href="index.html">Botilleria Combinado Nacional</a></li>
-                <li class="derecha"><a href="galeria.html">Galeria</a></li>
-                <li class="derecha"><a href="login.html">Iniciar Sesion</a></li>
-            </ul>
-        </nav> 
+        <div class="barra-navegacion">
+            <div class="cabecera logo"><img src="galeria/logo.jpg"></div>
+            <div class="cabecera isquierda"><a href="index.html">Botilleria Combinado Nacional</a></div>
+            <div class="cabecera der1"><a href="login.html">Inicio de sesión</a></div>
+            <div class="cabecera der2"><a href="galeria.html">galeria</a></div>
+        </div>
+        <div class="cabecera abajo"><img src="galeria/imagen principal.jpg"></div>
     </header>
     <br/>
-    
-    <figure>
-        <img src="galeria/imagen principal.jpg" alt="Imagen no disponible"/>
-    </figure>
-    <br/>
     <main>
-        <article>
-            <h1>Inicio de sesion</h1>
-            <form action="" method="post">
-               <fieldset>
-                    <legend>Email</legend>
-                    <input type="text" id="mail" placeholder="Ingrece su correo" maxlength="50"/>
-               </fieldset> 
-               <br/>
-               <fieldset>
-                    <legend>Password</legend>
-                    <input type="text" id="clave" placeholder="Ingrece su contraseña" maxlength="50"/>
-               </fieldset> 
-               <br/>
-               <input class="boton" type="submit" value="login"/>
-            </form>
-        </article>
+        <div class="contenedor-login">
+            <!-- Contenedor interior con borde segmentado -->
+            <div class="caja-login">
+                <h2>INICIAR SESIÓN</h2>
+                
+                <form action="#" method="POST">
+                    <div class="grupo-formulario">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="grupo-formulario">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+                    
+                    <div class="grupo-boton">
+                        <button type="submit" class="boton-login">Login</button>
+                    </div>
+                </form>
+            </div>
+        </div>
     </main>
-    <footer>
-        <p><strong>Desarrollado por: Juan José Sánchez Santelices</strong></p>
-    </footer>
+    <br/>
+       
+    <footer><strong>Desarrollador:  Juan José Sánchez Santelices</strong></footer>
 </body>
 </html>
