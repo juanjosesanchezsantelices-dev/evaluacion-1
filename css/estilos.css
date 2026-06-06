@@ -1,116 +1,94 @@
-html, body, h1, h2, ul, li, a, figure {
-    margin: 0;
-    padding: 0;
-    font-family: Calibri, Arial;
-    box-sizing: border-box; 
-}
-
-*, *:before, *:after {
-    box-sizing: inherit;
-}
-
-body {
-    width: 90%;
-    max-width: 1000px; 
-    margin-left: auto;
-    margin-right: auto;
-}
-
 header {
-    background-color: rgb(231, 94, 94);
-    border-radius: 10px;
-    padding: 10px;
-    width: 100%; 
-}
-
-header img {
-    display: inline-block;
-    vertical-align: middle; 
-    width: 15%; 
-}
-
-header nav {
-    display: inline-block;
-    vertical-align: middle; 
-    width: 84%; 
-}
-
-header ul {
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
     width: 100%;
 }
 
-header li {
+/* Caja única que encierra los 4 elementos superiores */
+.barra-navegacion {
+    width: 100%;
+    background-color: brown;     /* Color de relleno de la barra */
+    padding: 15px;                 /* Espacio interno para que no toque los bordes */
+    box-sizing: border-box;        /* Evita que altere el ancho de la pantalla */
+}
+
+/* Forzar que todos los enlaces dentro de la barra sean blancos */
+.barra-navegacion a {
+    color: white;
+    text-decoration: none;         /* Opcional: quita el subrayado de los enlaces */
+}
+
+/* Mantenemos la alineación horizontal base para los elementos internos */
+.logo, .isquierda, .der1, .der2 {
     display: inline-block;
+    vertical-align: middle;
+    width: 23%;                    /* Cada uno ocupa casi un cuarto del espacio */
+    font-size: 1.2rem;             
+    color: white;                  /* Color de texto por defecto */
+    padding: 0 10px;               /* 0 arriba/abajo, 10px de relleno horizontal (izquierda/derecha) */
+    box-sizing: border-box;        /* Evita que el borde y el padding sumen ancho y rompan la fila */
 }
 
-header li.derecha {
-    float: right;
+.der1, .der2 {
+    text-align: right;
 }
 
-nav ul li a {
-    text-decoration: none;
-    font-size: 20px;
-    color: #730303;
-    font-weight: bold;
-    padding-left: 10px;
-    padding-right: 20px; 
+/* La imagen principal queda abajo y completamente libre del borde */
+.abajo {
+    display: block;
+    clear: both; 
+    width: 100%;
+    margin-top: 25px;              /* Separación entre la barra con borde y la imagen */
 }
 
-nav ul li a:hover {
-    text-decoration: underline;
-    color: black;
+.abajo img {
+    width: 100%;
+    display: block;
 }
 
-main {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 30px; 
-    align-items: center; 
-    width: 100%; 
-    margin-top: 20px;
-    margin-bottom: 20px;
+body {
+    margin: 0;
+    padding: 0;
 }
 
-main section {
-    background-color: rgb(231, 94, 94); 
-    padding: 20px;
-    border-radius: 8px;
-    height: 100%; 
-} 
-
-main section ul li {
-    text-decoration: none;
-    font-size: 20px;
-    color: #730303;
-    font-weight: bold;
-    padding-left: 10px;
-    padding-right: 50px;
+/* --- CAMBIOS AQUÍ: Simula el comportamiento de una tabla --- */
+.cuerpo {
+    width: 100%;
+    display: table;          /* Actúa como un contenedor de tabla */
+    table-layout: fixed;     /* Fuerza a que las celdas respeten el ancho del 50% */
 }
 
-main section p {
-    text-decoration: none;
-    font-size: 30px;
-    color: #730303;
-    font-weight: bold;
-    padding-left: 10px;
-    padding-right: 50px;
+/* Cada bloque ocupa exactamente la mitad de la página */
+.gerente, .lista {
+    display: table-cell;     /* Cambiado de inline-block a table-cell */
+    vertical-align: middle;  /* Ahora funciona perfectamente para centrar el texto */
+    width: 50%;             
+    box-sizing: border-box;
 }
 
-.foto-gerente img, figure img {
-    width: 100%; 
+/* Restaura el tamaño del texto para la lista */
+.lista {
+    font-size: 30px; 
+    padding: 20px; 
+    background-color: brown;
+    color:white;
+}
+
+.lista p{
+    text-align: center;
+}
+
+/* Asegura que la imagen ocupe su mitad correspondiente */
+.gerente img {
+    width: 100%;
     height: auto;
-    display: block; 
-    border-radius: 8px; 
-} 
+    display: block;
+}
 
 footer {
-    text-align: center;
-    font-size: 30px;
-    background-color: rgb(231, 94, 94);
-    padding: 20px 0;
-    width: 100%; 
-    border-radius: 10px;
+    width: 100%;
+    background-color:brown;     /* Mismo color rojo de la barra de navegación */
+    text-align: center;            /* Centra el texto horizontalmente */
+    padding: 30px 0;               /* Agrandar: da espacio arriba y abajo */
+    font-size: 1.5rem;             /* Agrandar: aumenta el tamaño de la letra */
+    color: white;                  /* Color de texto blanco para que contraste */
+    box-sizing: border-box;        /* Evita que el padding altere el ancho total */
 }
